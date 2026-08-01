@@ -1,0 +1,6 @@
+{
+  "name": "概率计算",
+  "description": "从随机事件到AI推断的概率计算实验室。包含古典概率实验、贝叶斯定理、分布可视化、微积分区间计算以及AI概率洞察。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
